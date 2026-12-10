@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR" data-type="software">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Suporte SMW — Atendimento e expedição</title>
+  <meta name="description" content="A rotina do suporte SMW: tarefas, atendimento ao cliente e acompanhamento de pedidos.">
+  <meta name="theme-color" content="#542344"><meta name="page-type" content="software"><meta name="site-kind" content="software">
+  <meta property="og:title" content="Suporte SMW"><meta property="og:description" content="Atendimento, pedidos e rotina em um só lugar."><meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=1"><script type="module" src="app.js?v=1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <section id="login-view" class="login-view" aria-labelledby="login-title">
+    <div class="login-aside"><span class="wordmark">smw<span>.</span></span><div><span class="eyebrow">SUPORTE SMW</span><p class="login-motto">Cuidado em<br> cada <em>contato.</em></p><p>Um espaço para acompanhar pedidos,<br>organizar retornos e cuidar dos clientes.</p></div><span class="login-note">Atendimento · Expedição · Rotina</span></div>
+    <div class="login-main"><div class="login-card"><span class="eyebrow">BEM-VINDA AO SEU ESPAÇO</span><h1>Entre no Suporte SMW.</h1><p class="muted">Acesse a rotina de atendimento da equipe.</p><form id="login-form"><label>E-mail de acesso<input name="email" type="email" autocomplete="username" required></label><label>Senha<span class="password-wrap"><input name="password" type="password" autocomplete="current-password" required><button type="button" id="password-toggle" aria-label="Mostrar senha">Mostrar</button></span></label><p id="login-error" class="error" role="alert"></p><button class="button" id="login-button" type="submit">Entrar na conta</button></form><div id="setup-note" class="notice" hidden><strong>Conexão ainda não configurada</strong><p>O login e o armazenamento precisam de um projeto de banco de dados próprio.</p><button class="text-button" id="preview-button">Conhecer a interface</button></div><small>Acesso restrito à equipe de suporte.</small></div></div>
+  </section>
+  <div id="app-view" hidden>
+    <div id="preview-banner" class="preview-banner" hidden>Prévia da interface · Sem conexão com o banco. Cadastros e salvamento indisponíveis.</div>
+    <div id="scrim" class="scrim"></div>
+    <aside id="sidebar" class="sidebar" aria-label="Navegação principal"><a class="brand" href="#inicio"><span class="wordmark">smw<span>.</span></span><span>SUPORTE & CUIDADO</span></a><span class="nav-label">ESPAÇO DE TRABALHO</span><nav id="navigation"></nav><div class="sidebar-bottom"><div class="connection"><span id="connection-state">Conectando…</span><button id="refresh-button" class="icon-button" aria-label="Atualizar dados">↻</button></div><div class="account"><span class="avatar">S</span><div><strong>Equipe de suporte</strong><small id="account-name"></small></div><button id="logout-button" class="icon-button" aria-label="Sair da conta" title="Sair da conta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H4v18h5M13 8l5 4-5 4M9 12h9"/></svg></button></div></div></aside>
+    <div class="shell"><header class="topbar"><button id="menu-button" class="icon-button menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="sidebar">☰</button><div class="breadcrumb">Suporte SMW <span>/</span> <strong id="page-label">Visão geral</strong></div><span id="header-date"></span></header><main id="main" tabindex="-1"></main><footer><span>Suporte SMW</span><span>Horário de Brasília</span></footer></div>
+    <dialog id="editor" aria-labelledby="editor-title"><form id="item-form"><div class="dialog-head"><div><span class="eyebrow" id="editor-kind"></span><h2 id="editor-title">Novo registro</h2></div><button type="button" class="icon-button" data-close="editor" aria-label="Fechar formulário">×</button></div><div id="form-fields" class="form-grid"></div><p id="form-error" class="error" role="alert"></p><div class="dialog-actions"><button type="button" class="button secondary" data-close="editor">Cancelar</button><button type="submit" class="button" id="save-button">Salvar registro</button></div></form></dialog>
+    <dialog id="detail" aria-labelledby="detail-title"><div id="detail-content"></div></dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title"><h2 id="confirm-title">Excluir registro?</h2><p>O registro será removido da conta. Esta ação não pode ser desfeita.</p><p id="delete-error" class="error" role="alert"></p><div class="dialog-actions"><button class="button secondary" data-close="confirm">Cancelar</button><button class="button danger" id="confirm-delete">Excluir registro</button></div></dialog>
+  </div><div id="toast" class="toast" role="status"></div>
+  <noscript>Ative o JavaScript para acessar o Suporte SMW.</noscript>
+</body></html>
