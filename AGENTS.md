@@ -1,6 +1,6 @@
 # Suporte SMW
 
-- Projeto separado. Não alterar o Sistema Social Media SMW nem os outros sites.
+- Em 11/12/2026, o usuário mudou o escopo: reunir Suporte e Social Media no mesmo site com seletor no login e permissões por conta. A implementação ativa agora é ../sistema-social-media-smw/suporte/. Esta pasta mantém a primeira versão histórica.
 - Preservar o painel compacto, navegação lateral e telas separadas. Não converter em landing page.
 - Usar português do Brasil e datas em America/Sao_Paulo.
 - Paleta solicitada: #542344, #74528C, #E8DDF1, #FAF8FC.
